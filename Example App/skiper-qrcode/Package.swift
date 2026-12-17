@@ -10,9 +10,9 @@ let package = Package(
         .library(name: "SkiperQRCode", type: .dynamic, targets: ["SkiperQRCode"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.6.27"),
-        .package(url: "https://source.skip.tools/skip-fuse-ui.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-qrcode.git", from: "0.0.1")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.6.27"),
+        .package(url: "https://github.com/skiptools/skip-fuse-ui.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-qrcode.git", from: "0.0.1")
     ],
     targets: [
         .target(name: "SkiperQRCode", dependencies: [
